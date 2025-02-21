@@ -34,10 +34,24 @@
 ![image](https://github.com/user-attachments/assets/83fb78cc-6323-40ff-a1bd-15df3ded35d2)
 * 変換開始ボタンを押すと変換が開始されます \
 ![image](https://github.com/user-attachments/assets/84a670a5-90b2-415f-9fbe-efbd2342f19b)
-* 変換完了したら、出力ファイル(mp4)欄のファイルが生成されます
+* 変換完了したら、出力ファイル(mp4)欄のファイルが生成されます \
 ![image](https://github.com/user-attachments/assets/58704fbd-cda0-48fb-a60c-f08b1c9dc638)
-* 出力ファイル(mp4)をダブルクリックして再生テストします
+* 出力ファイル(mp4)をダブルクリックして再生テストします \
 ![image](https://github.com/user-attachments/assets/be3f6e8e-a6b3-4070-9a15-0d9712b8e2a1)
 
 
 # 顔画像のカスタマイズ方法
+顔の画像を変更できます。一つのフォルダに4つのファイル(face_1.png, face_2.png, face_3.png, face_4.png)を格納してください。  \
+同じフォルダに4ファイルが格納されていれば、フォルダ名は何でも大丈夫です。 \
+ファイル形式はpng画像のみ対応しています。4つの画像サイズは同一にしてください。  \
+また、**画像の高さと幅は、それぞれ偶数の値**にしてください。
+
+1. `face_1.png` : 普通の顔 \
+![image](https://github.com/user-attachments/assets/8092cfb0-5aa1-46b9-96e7-b3f554455e3d)
+2. `face_2.png` : 口を小さく開けた顔 \
+![image](https://github.com/user-attachments/assets/96deaa26-d93d-436e-8ec6-439f6cced1e0)
+3. `face_3.png` : 口を大きく開けた顔 \
+![image](https://github.com/user-attachments/assets/f9e5f1db-cd1e-4f67-8423-faaf7b96502f)
+4. `face_4.png` : 瞬きしている顔 \
+![image](https://github.com/user-attachments/assets/fa987eb0-dce7-43a6-a844-fc8aada5f4cc)
+
