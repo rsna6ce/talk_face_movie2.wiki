@@ -16,6 +16,7 @@
 
 # 使用方法
 * ZIPファイルを展開したフォルダの中の `talk_face_movie2.exe` をダブルクリックして起動してください。プログラムが立ち上がります \
+(不明な発行元のメッセージが出る場合があります。詳細情報の文字と実行ボタンを順にクリックします) \
 ![image](https://github.com/user-attachments/assets/2c8a1566-2052-4dae-83ef-8936b69d4f89)
 * 入力ファイル(wav/mp3) 欄の右側`...` ボタンをクリックします \
 ![image](https://github.com/user-attachments/assets/86fd7ea4-dd77-45f9-8f51-dfa746f98467)
