@@ -29,8 +29,8 @@
 （ZIP展開したフォルダのimageフォルダを使用する場合は省略可。フォルダは`image\`のままでOK）
 ![image](https://github.com/user-attachments/assets/0da174ee-a2a9-48db-bfd9-640318536adf)
 * 顔画像フォルダのface_1.pngを指定してくださいダイアログが開くので、face_1.pngファイルを指定します。 \
-（この例ではtalk_face_movie2付属のサンプル画像を使用します）
-![image](https://github.com/user-attachments/assets/b0169d8a-153e-42bf-80b5-fb54adc065fb)
+（この例ではtalk_face_movie2付属のサンプル画像を使用します） \
+![image](https://github.com/user-attachments/assets/8f82bb66-4cbe-4dc0-900d-4d7a80d3af0f)
 * ffmpegパスは原則変更する必要がありません。（ffmpegの環境変数Pathを通していない場合はffmpeg.exeを直接してい可能） \
 ![image](https://github.com/user-attachments/assets/577ea231-8082-4951-94f9-8ea8ce19f714)
 * パラメータ設定は、ちょうどいい値が入っているので、基本的には変更不要です \
@@ -40,7 +40,8 @@
 * 変換完了したら、出力ファイル(mp4)欄のファイルが生成されます \
 ![image](https://github.com/user-attachments/assets/58704fbd-cda0-48fb-a60c-f08b1c9dc638)
 * 出力ファイル(mp4)をダブルクリックして再生テストします \
-![image](https://github.com/user-attachments/assets/be3f6e8e-a6b3-4070-9a15-0d9712b8e2a1)
+![image](https://github.com/user-attachments/assets/e3ca38e9-26d3-4a9f-a998-b245199eaff8)
+
 
 
 # 顔画像のカスタマイズ方法
@@ -51,11 +52,12 @@
 また、**画像の高さと幅は、それぞれ偶数の値**にしてください。
 
 1. `face_1.png` : 普通の顔 \
-![image](https://github.com/user-attachments/assets/8092cfb0-5aa1-46b9-96e7-b3f554455e3d)
+![image](https://github.com/user-attachments/assets/8c745093-742c-4e5e-88bc-2afac8a4d724)
 2. `face_2.png` : 口を小さく開けた顔 \
-![image](https://github.com/user-attachments/assets/96deaa26-d93d-436e-8ec6-439f6cced1e0)
+![image](https://github.com/user-attachments/assets/211236f3-d9d1-49a2-823f-c025625de68d)
 3. `face_3.png` : 口を大きく開けた顔 \
-![image](https://github.com/user-attachments/assets/f9e5f1db-cd1e-4f67-8423-faaf7b96502f)
+![image](https://github.com/user-attachments/assets/bfc4ef26-359a-47b1-8eeb-da459d7ebda1)
 4. `face_4.png` : 瞬きしている顔 \
-![image](https://github.com/user-attachments/assets/fa987eb0-dce7-43a6-a844-fc8aada5f4cc)
+![image](https://github.com/user-attachments/assets/fecc1362-7af5-4209-9105-1960e7c2b3f8)
+
 
