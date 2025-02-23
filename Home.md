@@ -6,7 +6,9 @@
 
 ## talk_face_movie2アプリケーションの入手
 * こちらのZIPファイルをダウンロードして任意のフォルダに展開してください
-    * [talk_face_movie2_0.91.zip](https://github.com/user-attachments/files/18920106/talk_face_movie2_0.91.zip)
+    * [talk_face_movie2_0.92.zip](https://github.com/user-attachments/files/18929062/talk_face_movie2_0.92.zip)
+
+
 
 ## ffmpegのインストール
 * mp4のエンコードにffmpegを使用します
