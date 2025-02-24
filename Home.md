@@ -31,6 +31,7 @@
 （この例ではtalk_face_movie2付属のサンプル画像を使用します） \
 ![image](https://github.com/user-attachments/assets/8f82bb66-4cbe-4dc0-900d-4d7a80d3af0f)
 * ffmpegパスは原則変更する必要がありません。\
+環境変数設定を省略した場合は、`...`ボタンを押して、ダウンロードして展開したffmpeg.exeを指定してください \
 ![image](https://github.com/user-attachments/assets/577ea231-8082-4951-94f9-8ea8ce19f714)
 * パラメータ設定は、ちょうどいい値が入っているので、基本的には変更不要です \
 ![image](https://github.com/user-attachments/assets/83fb78cc-6323-40ff-a1bd-15df3ded35d2)
